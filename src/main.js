@@ -279,8 +279,8 @@ function animate() {
 
     setTimeout(() => {
       win.remove();
-      // window.location.href = window.location.href;
-      init();
+      window.location.href = window.location.href;
+      // init();
     },2000);
   }
   //loos condition
